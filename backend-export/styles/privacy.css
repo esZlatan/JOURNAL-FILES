@@ -1,0 +1,5 @@
+/* Privacy styles for financial values */
+.blur-financial {
+  filter: blur(4px);
+  user-select: none;
+}
